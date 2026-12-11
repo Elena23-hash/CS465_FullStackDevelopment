@@ -15,7 +15,7 @@
     </p>
     <p class="card-text" [innerHTML]="trip.description"></p>
   </div>
-  <div class="card-footer">
+  <div class="card-footer" *ngIf="isLoggedIn()">
     <button class="btn btn-info me-2" (click)="editTrip(trip)">
       Edit Trip
     </button>
